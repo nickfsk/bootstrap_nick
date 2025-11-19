@@ -27,7 +27,7 @@ The keyword !important declares higher priority over the specific style rules fo
 */
 
 .btn-primary{
-  background-color:#ea383c !important;
+  background-color:#ca0f0fde !important;
   border: none !important;
 }
 
@@ -54,6 +54,15 @@ The keyword !important declares higher priority over the specific style rules fo
   letter-spacing: 0.8rem;
 }
 
+.display-1{
+  font-size: xx-large !important
+}
+
+
+display-6{
+  font-size: xx-large !important
+}
+
 .herobanner h1{
   background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 196, 0, 0.75), rgba(255, 255, 255, 0))
 }
@@ -69,6 +78,12 @@ The keyword !important declares higher priority over the specific style rules fo
   border: none !important;
 }
 
+.btn-warning{
+  background-color: black;
+  color: #fff !important;
+  border: none !important;
+}
+
 .homepage-card img {
   width: 100%;
   height: 10rem;
@@ -78,4 +93,8 @@ The keyword !important declares higher priority over the specific style rules fo
   background-repeat: no-repeat;
   background-image: url("https://placehold.co/100x100/orange/white?text=Image Placeholder");
   /* text-indent: -9999px; */ /* remove or comment out if all images are available */
+}
+
+.social-icons a{
+    color: #fff;
 }
